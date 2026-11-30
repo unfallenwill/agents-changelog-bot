@@ -27,6 +27,7 @@
     "https://cursor.com/changelog/start-from-scratch"
   ],
   "opencode": [
+    "github:anomalyco/opencode:462612441",
     "github:anomalyco/opencode:458818306",
     "github:anomalyco/opencode:455647445",
     "github:anomalyco/opencode:455202350",
@@ -35,8 +36,7 @@
     "github:anomalyco/opencode:448257298",
     "github:anomalyco/opencode:447752835",
     "github:anomalyco/opencode:444009048",
-    "github:anomalyco/opencode:442212713",
-    "github:anomalyco/opencode:440226160"
+    "github:anomalyco/opencode:442212713"
   ],
   "copilot": [
     "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
@@ -116,8 +116,7 @@
     "github:openclaw/openclaw:457607409",
     "github:openclaw/openclaw:458541909",
     "github:openclaw/openclaw:457476003",
-    "github:openclaw/openclaw:456491349",
-    "github:openclaw/openclaw:454859631"
+    "github:openclaw/openclaw:456491349"
   ],
   "cline": [
     "github:cline/cline:459225065",
