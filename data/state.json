@@ -1,5 +1,6 @@
 {
   "claude-code": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
@@ -8,12 +9,9 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.327",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.325",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.322"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.323"
   ],
-  "codex": [
-    "github:openai/codex:456141969"
-  ],
+  "codex": [],
   "cursor": [
     "https://cursor.com/changelog/voice-chat",
     "https://cursor.com/changelog/build-live-apps",
@@ -39,16 +37,16 @@
     "github:anomalyco/opencode:442212713"
   ],
   "copilot": [
+    "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+    "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+    "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+    "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+    "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
     "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
     "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
     "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
     "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack",
-    "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats",
-    "https://github.blog/changelog/2026-11-23-usage-reports-will-include-a-user-id-column-starting-december-1",
-    "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available",
-    "https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate",
-    "https://github.blog/changelog/2026-11-20-pin-your-favorite-repositories-to-your-dashboard",
-    "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host"
+    "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:429709436",
@@ -82,6 +80,7 @@
     "github:deepseek-ai/deepseek-harness:428584211"
   ],
   "qoder": [
+    "qoder:Qoder 0.6.1",
     "qoder:Qoder 0.5.21",
     "qoder:Qoder 0.5.20",
     "qoder:Qoder 0.5.18",
@@ -90,8 +89,7 @@
     "qoder:Qoder 0.5.14",
     "qoder:Qoder 0.5.13",
     "qoder:Qoder 0.5.12",
-    "qoder:Qoder 0.5.11",
-    "qoder:Qoder 0.5.7"
+    "qoder:Qoder 0.5.11"
   ],
   "chatgpt": [
     "learn-chatgpt:github-release-456141969",
@@ -111,12 +109,12 @@
     "learn-chatgpt:github-release-440934118"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:464115412",
     "github:openclaw/openclaw:462084849",
     "github:openclaw/openclaw:461272325",
     "github:openclaw/openclaw:457607409",
     "github:openclaw/openclaw:458541909",
-    "github:openclaw/openclaw:457476003",
-    "github:openclaw/openclaw:456491349"
+    "github:openclaw/openclaw:457476003"
   ],
   "cline": [
     "github:cline/cline:459225065",
