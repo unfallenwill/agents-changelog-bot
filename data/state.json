@@ -1,5 +1,6 @@
 {
   "claude-code": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
@@ -8,10 +9,11 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.328",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.327",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.325",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.323"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.325"
   ],
-  "codex": [],
+  "codex": [
+    "github:openai/codex:465721177"
+  ],
   "cursor": [
     "https://cursor.com/changelog/voice-chat",
     "https://cursor.com/changelog/build-live-apps",
@@ -37,16 +39,16 @@
     "github:anomalyco/opencode:442212713"
   ],
   "copilot": [
+    "https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+    "https://github.blog/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+    "https://github.blog/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+    "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+    "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+    "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+    "https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
     "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
     "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-    "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-    "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-    "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-    "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-    "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
-    "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
-    "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack",
-    "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats"
+    "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:429709436",
@@ -92,6 +94,7 @@
     "qoder:Qoder 0.5.11"
   ],
   "chatgpt": [
+    "learn-chatgpt:github-release-465721177",
     "learn-chatgpt:github-release-456141969",
     "learn-chatgpt:codex-2026-11-23-app",
     "learn-chatgpt:github-release-452122665",
@@ -105,16 +108,15 @@
     "learn-chatgpt:codex-2026-11-12-app",
     "learn-chatgpt:github-release-442267349",
     "learn-chatgpt:codex-2026-11-10-app",
-    "learn-chatgpt:codex-2026-11-10-mobile",
-    "learn-chatgpt:github-release-440934118"
+    "learn-chatgpt:codex-2026-11-10-mobile"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:465870871",
     "github:openclaw/openclaw:464115412",
     "github:openclaw/openclaw:462084849",
     "github:openclaw/openclaw:461272325",
     "github:openclaw/openclaw:457607409",
-    "github:openclaw/openclaw:458541909",
-    "github:openclaw/openclaw:457476003"
+    "github:openclaw/openclaw:458541909"
   ],
   "cline": [
     "github:cline/cline:459225065",
@@ -133,6 +135,7 @@
     "github:Kilo-Org/kilocode:452785010"
   ],
   "devin": [
+    "devin:v3.16.11:December 2, 2026",
     "devin:v3.15.14:November 25, 2026",
     "devin:v3.14.30833:November 20, 2026",
     "devin:v3.14.30825:November 18, 2026",
@@ -141,7 +144,6 @@
     "devin:v3.12.59:November 12, 2026",
     "devin:v3.12.57:November 12, 2026",
     "devin:v3.12.43:November 9, 2026",
-    "devin:v3.12.32:November 8, 2026",
-    "devin:v3.11.238:October 30, 2026"
+    "devin:v3.12.32:November 8, 2026"
   ]
 }
