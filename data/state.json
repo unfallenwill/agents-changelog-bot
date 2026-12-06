@@ -11,9 +11,7 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
   ],
-  "codex": [
-    "github:openai/codex:468588976"
-  ],
+  "codex": [],
   "cursor": [
     "https://cursor.com/changelog/voice-chat",
     "https://cursor.com/changelog/build-live-apps",
@@ -70,6 +68,7 @@
     "github:zai-org/ZCode:395574116"
   ],
   "deepseek-harness": [
+    "github:deepseek-ai/deepseek-harness:470379072",
     "github:deepseek-ai/deepseek-harness:461548522",
     "github:deepseek-ai/deepseek-harness:454383540",
     "github:deepseek-ai/deepseek-harness:454164291",
@@ -78,8 +77,7 @@
     "github:deepseek-ai/deepseek-harness:443956880",
     "github:deepseek-ai/deepseek-harness:441607356",
     "github:deepseek-ai/deepseek-harness:433935433",
-    "github:deepseek-ai/deepseek-harness:432408236",
-    "github:deepseek-ai/deepseek-harness:428584211"
+    "github:deepseek-ai/deepseek-harness:432408236"
   ],
   "qoder": [
     "qoder:Qoder 0.6.2",
@@ -112,11 +110,11 @@
   ],
   "openclaw": [
     "github:openclaw/openclaw:469930456",
+    "github:openclaw/openclaw:470014799",
     "github:openclaw/openclaw:468007708",
     "github:openclaw/openclaw:465870871",
     "github:openclaw/openclaw:464115412",
-    "github:openclaw/openclaw:462084849",
-    "github:openclaw/openclaw:461272325"
+    "github:openclaw/openclaw:462084849"
   ],
   "cline": [
     "github:cline/cline:459225065",
