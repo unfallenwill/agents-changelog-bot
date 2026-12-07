@@ -13,6 +13,7 @@
   ],
   "codex": [],
   "cursor": [
+    "https://cursor.com/changelog/multiplayer-slack",
     "https://cursor.com/changelog/voice-chat",
     "https://cursor.com/changelog/build-live-apps",
     "https://cursor.com/changelog/agent-sdk",
@@ -21,8 +22,7 @@
     "https://cursor.com/changelog/remote-control-local-agents",
     "https://cursor.com/changelog/rollouts-and-security-reviewer",
     "https://cursor.com/changelog/projects",
-    "https://cursor.com/changelog/self-hosted-machines",
-    "https://cursor.com/changelog/start-from-scratch"
+    "https://cursor.com/changelog/self-hosted-machines"
   ],
   "opencode": [
     "github:anomalyco/opencode:469857796",
@@ -109,6 +109,7 @@
     "learn-chatgpt:github-release-442267349"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:471630771",
     "github:openclaw/openclaw:469930456",
     "github:openclaw/openclaw:470014799",
     "github:openclaw/openclaw:468007708",
@@ -129,8 +130,7 @@
     "github:cline/cline:423833875"
   ],
   "kilocode": [
-    "github:Kilo-Org/kilocode:460364775",
-    "github:Kilo-Org/kilocode:452785010"
+    "github:Kilo-Org/kilocode:460364775"
   ],
   "devin": [
     "devin:v3.16.16:December 3, 2026",
