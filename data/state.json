@@ -1,5 +1,6 @@
 {
   "claude-code": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
@@ -8,8 +9,7 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.329"
   ],
   "codex": [],
   "cursor": [
@@ -25,6 +25,7 @@
     "https://cursor.com/changelog/self-hosted-machines"
   ],
   "opencode": [
+    "github:anomalyco/opencode:473316365",
     "github:anomalyco/opencode:469857796",
     "github:anomalyco/opencode:467087641",
     "github:anomalyco/opencode:462612441",
@@ -33,8 +34,7 @@
     "github:anomalyco/opencode:455202350",
     "github:anomalyco/opencode:449412892",
     "github:anomalyco/opencode:449357915",
-    "github:anomalyco/opencode:448257298",
-    "github:anomalyco/opencode:447752835"
+    "github:anomalyco/opencode:448257298"
   ],
   "copilot": [
     "https://github.blog/changelog/2026-12-04-billing-contact-emails-need-verification",
@@ -49,6 +49,7 @@
     "https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview"
   ],
   "minimax-code": [
+    "github:MiniMax-AI/minimax-code:472668399",
     "github:MiniMax-AI/minimax-code:429709436",
     "github:MiniMax-AI/minimax-code:407448963",
     "github:MiniMax-AI/minimax-code:406546709",
@@ -57,8 +58,7 @@
     "github:MiniMax-AI/minimax-code:401043858",
     "github:MiniMax-AI/minimax-code:401020384",
     "github:MiniMax-AI/minimax-code:399866736",
-    "github:MiniMax-AI/minimax-code:399418972",
-    "github:MiniMax-AI/minimax-code:398168640"
+    "github:MiniMax-AI/minimax-code:399418972"
   ],
   "zcode": [
     "github:zai-org/ZCode:455123330",
@@ -80,6 +80,7 @@
     "github:deepseek-ai/deepseek-harness:432408236"
   ],
   "qoder": [
+    "qoder:Qoder 0.6.6",
     "qoder:Qoder 0.6.2",
     "qoder:Qoder 0.6.1",
     "qoder:Qoder 0.5.21",
@@ -88,8 +89,7 @@
     "qoder:Qoder 0.5.17",
     "qoder:Qoder 0.5.16",
     "qoder:Qoder 0.5.14",
-    "qoder:Qoder 0.5.13",
-    "qoder:Qoder 0.5.12"
+    "qoder:Qoder 0.5.13"
   ],
   "chatgpt": [
     "learn-chatgpt:github-release-468588976",
@@ -109,13 +109,12 @@
     "learn-chatgpt:github-release-442267349"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:473503046",
     "github:openclaw/openclaw:471630771",
     "github:openclaw/openclaw:469930456",
     "github:openclaw/openclaw:470014799",
     "github:openclaw/openclaw:468007708",
-    "github:openclaw/openclaw:465870871",
-    "github:openclaw/openclaw:464115412",
-    "github:openclaw/openclaw:462084849"
+    "github:openclaw/openclaw:465870871"
   ],
   "cline": [
     "github:cline/cline:459225065",
