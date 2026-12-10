@@ -1,5 +1,6 @@
 {
   "claude-code": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
@@ -8,8 +9,7 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
   ],
   "codex": [
     "github:openai/codex:474571381"
@@ -27,24 +27,23 @@
     "https://cursor.com/changelog/self-hosted-machines"
   ],
   "opencode": [
+    "github:anomalyco/opencode:475791634",
     "github:anomalyco/opencode:474716558",
     "github:anomalyco/opencode:473316365",
     "github:anomalyco/opencode:469857796",
-    "github:anomalyco/opencode:467087641",
-    "github:anomalyco/opencode:462612441",
-    "github:anomalyco/opencode:458818306"
+    "github:anomalyco/opencode:467087641"
   ],
   "copilot": [
+    "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+    "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
     "https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
     "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
     "https://github.blog/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
     "https://github.blog/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
     "https://github.blog/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+    "https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2",
     "https://github.blog/changelog/2026-12-04-billing-contact-emails-need-verification",
-    "https://github.blog/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-    "https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-    "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-    "https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview"
+    "https://github.blog/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:472668399",
@@ -78,6 +77,7 @@
     "github:deepseek-ai/deepseek-harness:432408236"
   ],
   "qoder": [
+    "qoder:Qoder 0.6.8",
     "qoder:Qoder 0.6.6",
     "qoder:Qoder 0.6.2",
     "qoder:Qoder 0.6.1",
@@ -86,8 +86,7 @@
     "qoder:Qoder 0.5.18",
     "qoder:Qoder 0.5.17",
     "qoder:Qoder 0.5.16",
-    "qoder:Qoder 0.5.14",
-    "qoder:Qoder 0.5.13"
+    "qoder:Qoder 0.5.14"
   ],
   "chatgpt": [
     "learn-chatgpt:github-release-474571381",
@@ -107,13 +106,12 @@
     "learn-chatgpt:codex-2026-11-12-app"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:475947278",
     "github:openclaw/openclaw:474694169",
     "github:openclaw/openclaw:473503046",
     "github:openclaw/openclaw:471630771",
     "github:openclaw/openclaw:469930456",
-    "github:openclaw/openclaw:470014799",
-    "github:openclaw/openclaw:468007708",
-    "github:openclaw/openclaw:465870871"
+    "github:openclaw/openclaw:470014799"
   ],
   "cline": [
     "github:cline/cline:459225065",
@@ -131,6 +129,7 @@
     "github:Kilo-Org/kilocode:460364775"
   ],
   "devin": [
+    "devin:v3.17.16:December 9, 2026",
     "devin:v3.16.16:December 3, 2026",
     "devin:v3.16.11:December 2, 2026",
     "devin:v3.15.14:November 25, 2026",
@@ -139,7 +138,6 @@
     "devin:v3.14.30819:November 17, 2026",
     "devin:v3.13.4:November 17, 2026",
     "devin:v3.12.59:November 12, 2026",
-    "devin:v3.12.57:November 12, 2026",
-    "devin:v3.12.43:November 9, 2026"
+    "devin:v3.12.57:November 12, 2026"
   ]
 }
