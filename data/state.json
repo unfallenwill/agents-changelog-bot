@@ -1,5 +1,6 @@
 {
   "claude-code": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
@@ -8,11 +9,12 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
   ],
   "codex": [
-    "github:openai/codex:474571381"
+    "github:openai/codex:477730322",
+    "github:openai/codex:477686533",
+    "github:openai/codex:477503919"
   ],
   "cursor": [
     "https://cursor.com/changelog/multiplayer-slack",
@@ -34,16 +36,16 @@
     "github:anomalyco/opencode:467087641"
   ],
   "copilot": [
+    "https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
+    "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+    "https://github.blog/changelog/2026-12-10-issue-artifacts-ga",
+    "https://github.blog/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages",
+    "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+    "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga",
     "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
     "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
     "https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
-    "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
-    "https://github.blog/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
-    "https://github.blog/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-    "https://github.blog/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
-    "https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2",
-    "https://github.blog/changelog/2026-12-04-billing-contact-emails-need-verification",
-    "https://github.blog/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga"
+    "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:472668399",
@@ -65,6 +67,7 @@
     "github:zai-org/ZCode:395574116"
   ],
   "deepseek-harness": [
+    "github:deepseek-ai/deepseek-harness:478255166",
     "github:deepseek-ai/deepseek-harness:470379072",
     "github:deepseek-ai/deepseek-harness:461548522",
     "github:deepseek-ai/deepseek-harness:454383540",
@@ -73,8 +76,7 @@
     "github:deepseek-ai/deepseek-harness:448996768",
     "github:deepseek-ai/deepseek-harness:443956880",
     "github:deepseek-ai/deepseek-harness:441607356",
-    "github:deepseek-ai/deepseek-harness:433935433",
-    "github:deepseek-ai/deepseek-harness:432408236"
+    "github:deepseek-ai/deepseek-harness:433935433"
   ],
   "qoder": [
     "qoder:Qoder 0.6.8",
@@ -89,29 +91,28 @@
     "qoder:Qoder 0.5.14"
   ],
   "chatgpt": [
+    "learn-chatgpt:github-release-477730322",
+    "learn-chatgpt:github-release-477686533",
+    "learn-chatgpt:github-release-477503919",
+    "learn-chatgpt:codex-2026-12-10-app",
+    "learn-chatgpt:codex-2026-12-10-mobile",
     "learn-chatgpt:github-release-474571381",
+    "learn-chatgpt:codex-2026-12-08-app",
+    "learn-chatgpt:codex-2026-12-04-app",
     "learn-chatgpt:github-release-468588976",
     "learn-chatgpt:codex-2026-12-02-gpt-56-retirement",
     "learn-chatgpt:github-release-465721177",
-    "learn-chatgpt:github-release-456141969",
-    "learn-chatgpt:codex-2026-11-23-app",
-    "learn-chatgpt:github-release-452122665",
-    "learn-chatgpt:codex-2026-11-19-app",
-    "learn-chatgpt:codex-2026-11-18-mobile",
-    "learn-chatgpt:github-release-449494076",
-    "learn-chatgpt:codex-gpt-62-astra",
-    "learn-chatgpt:github-release-449266447",
-    "learn-chatgpt:github-release-443990865",
-    "learn-chatgpt:github-release-443793906",
-    "learn-chatgpt:codex-2026-11-12-app"
+    "learn-chatgpt:codex-2026-12-01-app",
+    "learn-chatgpt:codex-2026-12-01-mobile",
+    "learn-chatgpt:codex-2026-11-25-mobile",
+    "learn-chatgpt:github-release-456141969"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:477272980",
     "github:openclaw/openclaw:475947278",
     "github:openclaw/openclaw:474694169",
     "github:openclaw/openclaw:473503046",
-    "github:openclaw/openclaw:471630771",
-    "github:openclaw/openclaw:469930456",
-    "github:openclaw/openclaw:470014799"
+    "github:openclaw/openclaw:471630771"
   ],
   "cline": [
     "github:cline/cline:459225065",
