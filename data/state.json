@@ -1,5 +1,6 @@
 {
   "claude-code": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
@@ -8,10 +9,10 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
   ],
   "codex": [
+    "github:openai/codex:478976751",
     "github:openai/codex:477730322",
     "github:openai/codex:477686533",
     "github:openai/codex:477503919"
@@ -29,13 +30,14 @@
     "https://cursor.com/changelog/self-hosted-machines"
   ],
   "opencode": [
+    "github:anomalyco/opencode:478945580",
     "github:anomalyco/opencode:475791634",
     "github:anomalyco/opencode:474716558",
-    "github:anomalyco/opencode:473316365",
-    "github:anomalyco/opencode:469857796",
-    "github:anomalyco/opencode:467087641"
+    "github:anomalyco/opencode:473316365"
   ],
   "copilot": [
+    "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+    "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
     "https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
     "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
     "https://github.blog/changelog/2026-12-10-issue-artifacts-ga",
@@ -43,9 +45,7 @@
     "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
     "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga",
     "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-    "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-    "https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
-    "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga"
+    "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:472668399",
@@ -67,6 +67,7 @@
     "github:zai-org/ZCode:395574116"
   ],
   "deepseek-harness": [
+    "github:deepseek-ai/deepseek-harness:479439643",
     "github:deepseek-ai/deepseek-harness:478255166",
     "github:deepseek-ai/deepseek-harness:470379072",
     "github:deepseek-ai/deepseek-harness:461548522",
@@ -75,10 +76,10 @@
     "github:deepseek-ai/deepseek-harness:449981867",
     "github:deepseek-ai/deepseek-harness:448996768",
     "github:deepseek-ai/deepseek-harness:443956880",
-    "github:deepseek-ai/deepseek-harness:441607356",
-    "github:deepseek-ai/deepseek-harness:433935433"
+    "github:deepseek-ai/deepseek-harness:441607356"
   ],
   "qoder": [
+    "qoder:Qoder 0.6.9",
     "qoder:Qoder 0.6.8",
     "qoder:Qoder 0.6.6",
     "qoder:Qoder 0.6.2",
@@ -87,10 +88,10 @@
     "qoder:Qoder 0.5.20",
     "qoder:Qoder 0.5.18",
     "qoder:Qoder 0.5.17",
-    "qoder:Qoder 0.5.16",
-    "qoder:Qoder 0.5.14"
+    "qoder:Qoder 0.5.16"
   ],
   "chatgpt": [
+    "learn-chatgpt:github-release-478976751",
     "learn-chatgpt:github-release-477730322",
     "learn-chatgpt:github-release-477686533",
     "learn-chatgpt:github-release-477503919",
@@ -104,15 +105,14 @@
     "learn-chatgpt:github-release-465721177",
     "learn-chatgpt:codex-2026-12-01-app",
     "learn-chatgpt:codex-2026-12-01-mobile",
-    "learn-chatgpt:codex-2026-11-25-mobile",
-    "learn-chatgpt:github-release-456141969"
+    "learn-chatgpt:codex-2026-11-25-mobile"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:479109300",
+    "github:openclaw/openclaw:478492275",
     "github:openclaw/openclaw:477272980",
     "github:openclaw/openclaw:475947278",
-    "github:openclaw/openclaw:474694169",
-    "github:openclaw/openclaw:473503046",
-    "github:openclaw/openclaw:471630771"
+    "github:openclaw/openclaw:474694169"
   ],
   "cline": [
     "github:cline/cline:459225065",
