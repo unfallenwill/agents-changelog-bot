@@ -12,6 +12,7 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
   ],
   "codex": [
+    "github:openai/codex:479869332",
     "github:openai/codex:478976751",
     "github:openai/codex:477730322",
     "github:openai/codex:477686533",
@@ -36,6 +37,7 @@
     "github:anomalyco/opencode:473316365"
   ],
   "copilot": [
+    "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
     "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
     "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
     "https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
@@ -44,8 +46,7 @@
     "https://github.blog/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages",
     "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
     "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga",
-    "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-    "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga"
+    "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:472668399",
@@ -91,6 +92,7 @@
     "qoder:Qoder 0.5.16"
   ],
   "chatgpt": [
+    "learn-chatgpt:github-release-479869332",
     "learn-chatgpt:github-release-478976751",
     "learn-chatgpt:github-release-477730322",
     "learn-chatgpt:github-release-477686533",
@@ -104,8 +106,7 @@
     "learn-chatgpt:codex-2026-12-02-gpt-56-retirement",
     "learn-chatgpt:github-release-465721177",
     "learn-chatgpt:codex-2026-12-01-app",
-    "learn-chatgpt:codex-2026-12-01-mobile",
-    "learn-chatgpt:codex-2026-11-25-mobile"
+    "learn-chatgpt:codex-2026-12-01-mobile"
   ],
   "openclaw": [
     "github:openclaw/openclaw:479109300",
