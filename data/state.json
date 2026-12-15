@@ -1,5 +1,6 @@
 {
   "claude-code": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
@@ -8,15 +9,10 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
   ],
   "codex": [
-    "github:openai/codex:479869332",
-    "github:openai/codex:478976751",
-    "github:openai/codex:477730322",
-    "github:openai/codex:477686533",
-    "github:openai/codex:477503919"
+    "github:openai/codex:479869332"
   ],
   "cursor": [
     "https://cursor.com/changelog/multiplayer-slack",
@@ -37,16 +33,16 @@
     "github:anomalyco/opencode:473316365"
   ],
   "copilot": [
-    "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-    "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-    "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-    "https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
-    "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
-    "https://github.blog/changelog/2026-12-10-issue-artifacts-ga",
-    "https://github.blog/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages",
-    "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
-    "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga",
-    "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app"
+    "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+    "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
+    "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+    "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+    "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
+    "https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview",
+    "https://github.blog/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+    "https://github.blog/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga",
+    "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
+    "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:472668399",
@@ -92,6 +88,8 @@
     "qoder:Qoder 0.5.16"
   ],
   "chatgpt": [
+    "learn-chatgpt:codex-2026-12-14-chat-and-work",
+    "learn-chatgpt:codex-2026-12-14-skydive",
     "learn-chatgpt:github-release-479869332",
     "learn-chatgpt:github-release-478976751",
     "learn-chatgpt:github-release-477730322",
@@ -104,16 +102,14 @@
     "learn-chatgpt:codex-2026-12-04-app",
     "learn-chatgpt:github-release-468588976",
     "learn-chatgpt:codex-2026-12-02-gpt-56-retirement",
-    "learn-chatgpt:github-release-465721177",
-    "learn-chatgpt:codex-2026-12-01-app",
-    "learn-chatgpt:codex-2026-12-01-mobile"
+    "learn-chatgpt:github-release-465721177"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:482848625",
     "github:openclaw/openclaw:481352546",
     "github:openclaw/openclaw:481024449",
     "github:openclaw/openclaw:479109300",
-    "github:openclaw/openclaw:478492275",
-    "github:openclaw/openclaw:477272980"
+    "github:openclaw/openclaw:478492275"
   ],
   "cline": [
     "github:cline/cline:459225065",
@@ -128,9 +124,11 @@
     "github:cline/cline:423833875"
   ],
   "kilocode": [
+    "github:Kilo-Org/kilocode:483251134",
     "github:Kilo-Org/kilocode:460364775"
   ],
   "devin": [
+    "devin:v3.17.19:December 14, 2026",
     "devin:v3.17.16:December 9, 2026",
     "devin:v3.16.16:December 3, 2026",
     "devin:v3.16.11:December 2, 2026",
@@ -139,7 +137,6 @@
     "devin:v3.14.30825:November 18, 2026",
     "devin:v3.14.30819:November 17, 2026",
     "devin:v3.13.4:November 17, 2026",
-    "devin:v3.12.59:November 12, 2026",
-    "devin:v3.12.57:November 12, 2026"
+    "devin:v3.12.59:November 12, 2026"
   ]
 }
