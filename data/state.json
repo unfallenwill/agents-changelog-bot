@@ -1,5 +1,6 @@
 {
   "claude-code": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
@@ -8,11 +9,10 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
   ],
   "codex": [
-    "github:openai/codex:479869332"
+    "github:openai/codex:483942721"
   ],
   "cursor": [
     "https://cursor.com/changelog/multiplayer-slack",
@@ -33,16 +33,16 @@
     "github:anomalyco/opencode:473316365"
   ],
   "copilot": [
+    "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+    "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+    "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+    "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+    "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+    "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
     "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
     "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
     "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-    "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
-    "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-    "https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview",
-    "https://github.blog/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
-    "https://github.blog/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga",
-    "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
-    "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages"
+    "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:472668399",
@@ -64,6 +64,7 @@
     "github:zai-org/ZCode:395574116"
   ],
   "deepseek-harness": [
+    "github:deepseek-ai/deepseek-harness:484466018",
     "github:deepseek-ai/deepseek-harness:481315186",
     "github:deepseek-ai/deepseek-harness:479439643",
     "github:deepseek-ai/deepseek-harness:478255166",
@@ -72,8 +73,7 @@
     "github:deepseek-ai/deepseek-harness:454383540",
     "github:deepseek-ai/deepseek-harness:454164291",
     "github:deepseek-ai/deepseek-harness:449981867",
-    "github:deepseek-ai/deepseek-harness:448996768",
-    "github:deepseek-ai/deepseek-harness:443956880"
+    "github:deepseek-ai/deepseek-harness:448996768"
   ],
   "qoder": [
     "qoder:Qoder 0.6.9",
@@ -88,6 +88,7 @@
     "qoder:Qoder 0.5.16"
   ],
   "chatgpt": [
+    "learn-chatgpt:github-release-483942721",
     "learn-chatgpt:codex-2026-12-14-chat-and-work",
     "learn-chatgpt:codex-2026-12-14-skydive",
     "learn-chatgpt:github-release-479869332",
@@ -101,15 +102,14 @@
     "learn-chatgpt:codex-2026-12-08-app",
     "learn-chatgpt:codex-2026-12-04-app",
     "learn-chatgpt:github-release-468588976",
-    "learn-chatgpt:codex-2026-12-02-gpt-56-retirement",
-    "learn-chatgpt:github-release-465721177"
+    "learn-chatgpt:codex-2026-12-02-gpt-56-retirement"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:484488750",
     "github:openclaw/openclaw:482848625",
     "github:openclaw/openclaw:481352546",
     "github:openclaw/openclaw:481024449",
-    "github:openclaw/openclaw:479109300",
-    "github:openclaw/openclaw:478492275"
+    "github:openclaw/openclaw:479109300"
   ],
   "cline": [
     "github:cline/cline:459225065",
@@ -128,6 +128,8 @@
     "github:Kilo-Org/kilocode:460364775"
   ],
   "devin": [
+    "devin:v3.17.21:December 15, 2026",
+    "devin:v3.17.20:December 14, 2026",
     "devin:v3.17.19:December 14, 2026",
     "devin:v3.17.16:December 9, 2026",
     "devin:v3.16.16:December 3, 2026",
@@ -135,8 +137,6 @@
     "devin:v3.15.14:November 25, 2026",
     "devin:v3.14.30833:November 20, 2026",
     "devin:v3.14.30825:November 18, 2026",
-    "devin:v3.14.30819:November 17, 2026",
-    "devin:v3.13.4:November 17, 2026",
-    "devin:v3.12.59:November 12, 2026"
+    "devin:v3.14.30819:November 17, 2026"
   ]
 }
