@@ -1,15 +1,15 @@
 {
   "claude-code": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
   ],
   "codex": [
     "github:openai/codex:483942721"
@@ -33,16 +33,16 @@
     "github:anomalyco/opencode:473316365"
   ],
   "copilot": [
+    "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+    "https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+    "https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+    "https://github.blog/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+    "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+    "https://github.blog/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+    "https://github.blog/changelog/2026-12-16-ghes-metered-license-apis-ga",
+    "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
     "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
-    "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-    "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-    "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
-    "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
-    "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
-    "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-    "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
-    "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-    "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools"
+    "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:472668399",
@@ -112,20 +112,19 @@
     "github:openclaw/openclaw:479109300"
   ],
   "cline": [
+    "github:cline/cline:485449547",
+    "github:cline/cline:485200350",
+    "github:cline/cline:485101589",
+    "github:cline/cline:485168475",
+    "github:cline/cline:485130185",
     "github:cline/cline:459225065",
     "github:cline/cline:459143018",
     "github:cline/cline:459221349",
     "github:cline/cline:459158424",
-    "github:cline/cline:453479600",
-    "github:cline/cline:453459288",
-    "github:cline/cline:453474859",
-    "github:cline/cline:453464427",
-    "github:cline/cline:424033561",
-    "github:cline/cline:423833875"
+    "github:cline/cline:453479600"
   ],
   "kilocode": [
-    "github:Kilo-Org/kilocode:483251134",
-    "github:Kilo-Org/kilocode:460364775"
+    "github:Kilo-Org/kilocode:483251134"
   ],
   "devin": [
     "devin:v3.17.21:December 15, 2026",
