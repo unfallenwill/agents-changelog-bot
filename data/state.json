@@ -27,6 +27,7 @@
     "https://cursor.com/changelog/self-hosted-machines"
   ],
   "opencode": [
+    "github:anomalyco/opencode:489459868",
     "github:anomalyco/opencode:487795243",
     "github:anomalyco/opencode:487000379",
     "github:anomalyco/opencode:486374705",
@@ -108,11 +109,11 @@
     "learn-chatgpt:github-release-468588976"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:488884092",
     "github:openclaw/openclaw:487556868",
     "github:openclaw/openclaw:485932933",
     "github:openclaw/openclaw:484488750",
-    "github:openclaw/openclaw:482848625",
-    "github:openclaw/openclaw:481352546"
+    "github:openclaw/openclaw:482848625"
   ],
   "cline": [
     "github:cline/cline:485449547",
