@@ -27,14 +27,14 @@
     "https://cursor.com/changelog/self-hosted-machines"
   ],
   "opencode": [
+    "github:anomalyco/opencode:489798688",
     "github:anomalyco/opencode:489459868",
     "github:anomalyco/opencode:487795243",
     "github:anomalyco/opencode:487000379",
     "github:anomalyco/opencode:486374705",
     "github:anomalyco/opencode:486062830",
     "github:anomalyco/opencode:478945580",
-    "github:anomalyco/opencode:475791634",
-    "github:anomalyco/opencode:474716558"
+    "github:anomalyco/opencode:475791634"
   ],
   "copilot": [
     "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
@@ -132,6 +132,8 @@
     "github:Kilo-Org/kilocode:483251134"
   ],
   "devin": [
+    "devin:v3.17.27:December 20, 2026",
+    "devin:v3.17.22:December 17, 2026",
     "devin:v3.17.21:December 15, 2026",
     "devin:v3.17.20:December 14, 2026",
     "devin:v3.17.19:December 14, 2026",
@@ -139,8 +141,6 @@
     "devin:v3.16.16:December 3, 2026",
     "devin:v3.16.11:December 2, 2026",
     "devin:v3.15.14:November 25, 2026",
-    "devin:v3.14.30833:November 20, 2026",
-    "devin:v3.14.30825:November 18, 2026",
-    "devin:v3.14.30819:November 17, 2026"
+    "devin:v3.14.30833:November 20, 2026"
   ]
 }
