@@ -1,5 +1,7 @@
 {
   "claude-code": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
@@ -7,13 +9,9 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
   ],
-  "codex": [
-    "github:openai/codex:487135826"
-  ],
+  "codex": [],
   "cursor": [
     "https://cursor.com/changelog/multiplayer-slack",
     "https://cursor.com/changelog/voice-chat",
@@ -33,20 +31,19 @@
     "github:anomalyco/opencode:487000379",
     "github:anomalyco/opencode:486374705",
     "github:anomalyco/opencode:486062830",
-    "github:anomalyco/opencode:478945580",
-    "github:anomalyco/opencode:475791634"
+    "github:anomalyco/opencode:478945580"
   ],
   "copilot": [
+    "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com",
+    "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+    "https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+    "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+    "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
     "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
     "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
     "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
     "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-    "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-    "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-    "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
-    "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
-    "https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
-    "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles"
+    "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:472668399",
@@ -109,11 +106,11 @@
     "learn-chatgpt:github-release-468588976"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:491004898",
+    "github:openclaw/openclaw:491142438",
     "github:openclaw/openclaw:488884092",
     "github:openclaw/openclaw:487556868",
-    "github:openclaw/openclaw:485932933",
-    "github:openclaw/openclaw:484488750",
-    "github:openclaw/openclaw:482848625"
+    "github:openclaw/openclaw:485932933"
   ],
   "cline": [
     "github:cline/cline:485449547",
@@ -132,6 +129,7 @@
     "github:Kilo-Org/kilocode:483251134"
   ],
   "devin": [
+    "devin:v3.18.2:December 21, 2026",
     "devin:v3.17.27:December 20, 2026",
     "devin:v3.17.22:December 17, 2026",
     "devin:v3.17.21:December 15, 2026",
@@ -140,7 +138,6 @@
     "devin:v3.17.16:December 9, 2026",
     "devin:v3.16.16:December 3, 2026",
     "devin:v3.16.11:December 2, 2026",
-    "devin:v3.15.14:November 25, 2026",
-    "devin:v3.14.30833:November 20, 2026"
+    "devin:v3.15.14:November 25, 2026"
   ]
 }
