@@ -1,5 +1,7 @@
 {
   "claude-code": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
@@ -7,11 +9,11 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
   ],
-  "codex": [],
+  "codex": [
+    "github:openai/codex:493867928"
+  ],
   "cursor": [
     "https://cursor.com/changelog/multiplayer-slack",
     "https://cursor.com/changelog/voice-chat",
@@ -25,6 +27,7 @@
     "https://cursor.com/changelog/self-hosted-machines"
   ],
   "opencode": [
+    "github:anomalyco/opencode:492599242",
     "github:anomalyco/opencode:489798688",
     "github:anomalyco/opencode:489459868",
     "github:anomalyco/opencode:487795243",
@@ -34,6 +37,8 @@
     "github:anomalyco/opencode:478945580"
   ],
   "copilot": [
+    "https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+    "https://github.blog/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
     "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com",
     "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
     "https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
@@ -41,9 +46,7 @@
     "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
     "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
     "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-    "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
-    "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-    "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga"
+    "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:472668399",
@@ -89,6 +92,7 @@
     "qoder:Qoder 0.5.17"
   ],
   "chatgpt": [
+    "learn-chatgpt:github-release-493867928",
     "learn-chatgpt:github-release-487135826",
     "learn-chatgpt:github-release-483942721",
     "learn-chatgpt:codex-2026-12-14-chat-and-work",
@@ -102,15 +106,14 @@
     "learn-chatgpt:codex-2026-12-10-mobile",
     "learn-chatgpt:github-release-474571381",
     "learn-chatgpt:codex-2026-12-08-app",
-    "learn-chatgpt:codex-2026-12-04-app",
-    "learn-chatgpt:github-release-468588976"
+    "learn-chatgpt:codex-2026-12-04-app"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:493135969",
     "github:openclaw/openclaw:491004898",
     "github:openclaw/openclaw:491142438",
     "github:openclaw/openclaw:488884092",
-    "github:openclaw/openclaw:487556868",
-    "github:openclaw/openclaw:485932933"
+    "github:openclaw/openclaw:487556868"
   ],
   "cline": [
     "github:cline/cline:485449547",
@@ -125,6 +128,7 @@
     "github:cline/cline:453479600"
   ],
   "kilocode": [
+    "github:Kilo-Org/kilocode:493220781",
     "github:Kilo-Org/kilocode:488023937",
     "github:Kilo-Org/kilocode:483251134"
   ],
