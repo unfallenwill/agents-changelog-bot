@@ -1,5 +1,6 @@
 {
   "claude-code": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
@@ -8,8 +9,7 @@
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
   ],
   "codex": [
     "github:openai/codex:493867928"
@@ -33,10 +33,10 @@
     "github:anomalyco/opencode:487795243",
     "github:anomalyco/opencode:487000379",
     "github:anomalyco/opencode:486374705",
-    "github:anomalyco/opencode:486062830",
-    "github:anomalyco/opencode:478945580"
+    "github:anomalyco/opencode:486062830"
   ],
   "copilot": [
+    "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
     "https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
     "https://github.blog/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
     "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com",
@@ -45,8 +45,7 @@
     "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
     "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
     "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-    "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-    "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot"
+    "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:472668399",
@@ -68,6 +67,8 @@
     "github:zai-org/ZCode:395574116"
   ],
   "deepseek-harness": [
+    "github:deepseek-ai/deepseek-harness:494661076",
+    "github:deepseek-ai/deepseek-harness:494251925",
     "github:deepseek-ai/deepseek-harness:486291263",
     "github:deepseek-ai/deepseek-harness:484466018",
     "github:deepseek-ai/deepseek-harness:481315186",
@@ -75,11 +76,10 @@
     "github:deepseek-ai/deepseek-harness:478255166",
     "github:deepseek-ai/deepseek-harness:470379072",
     "github:deepseek-ai/deepseek-harness:461548522",
-    "github:deepseek-ai/deepseek-harness:454383540",
-    "github:deepseek-ai/deepseek-harness:454164291",
-    "github:deepseek-ai/deepseek-harness:449981867"
+    "github:deepseek-ai/deepseek-harness:454383540"
   ],
   "qoder": [
+    "qoder:Qoder 0.6.12",
     "qoder:Qoder 0.6.11",
     "qoder:Qoder 0.6.9",
     "qoder:Qoder 0.6.8",
@@ -88,8 +88,7 @@
     "qoder:Qoder 0.6.1",
     "qoder:Qoder 0.5.21",
     "qoder:Qoder 0.5.20",
-    "qoder:Qoder 0.5.18",
-    "qoder:Qoder 0.5.17"
+    "qoder:Qoder 0.5.18"
   ],
   "chatgpt": [
     "learn-chatgpt:github-release-493867928",
@@ -109,11 +108,11 @@
     "learn-chatgpt:codex-2026-12-04-app"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:495344808",
     "github:openclaw/openclaw:493135969",
     "github:openclaw/openclaw:491004898",
     "github:openclaw/openclaw:491142438",
-    "github:openclaw/openclaw:488884092",
-    "github:openclaw/openclaw:487556868"
+    "github:openclaw/openclaw:488884092"
   ],
   "cline": [
     "github:cline/cline:485449547",
@@ -128,9 +127,9 @@
     "github:cline/cline:453479600"
   ],
   "kilocode": [
+    "github:Kilo-Org/kilocode:495022908",
     "github:Kilo-Org/kilocode:493220781",
-    "github:Kilo-Org/kilocode:488023937",
-    "github:Kilo-Org/kilocode:483251134"
+    "github:Kilo-Org/kilocode:488023937"
   ],
   "devin": [
     "devin:v3.18.2:December 21, 2026",
