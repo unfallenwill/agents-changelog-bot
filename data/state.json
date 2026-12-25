@@ -36,6 +36,7 @@
     "github:anomalyco/opencode:486062830"
   ],
   "copilot": [
+    "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
     "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
     "https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
     "https://github.blog/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
@@ -44,8 +45,7 @@
     "https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
     "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
     "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
-    "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-    "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials"
+    "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026"
   ],
   "minimax-code": [
     "github:MiniMax-AI/minimax-code:472668399",
@@ -108,11 +108,11 @@
     "learn-chatgpt:codex-2026-12-04-app"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:496066762",
     "github:openclaw/openclaw:495344808",
     "github:openclaw/openclaw:493135969",
     "github:openclaw/openclaw:491004898",
-    "github:openclaw/openclaw:491142438",
-    "github:openclaw/openclaw:488884092"
+    "github:openclaw/openclaw:491142438"
   ],
   "cline": [
     "github:cline/cline:485449547",
@@ -132,6 +132,7 @@
     "github:Kilo-Org/kilocode:488023937"
   ],
   "devin": [
+    "devin:v3.18.13:December 25, 2026",
     "devin:v3.18.2:December 21, 2026",
     "devin:v3.17.27:December 20, 2026",
     "devin:v3.17.22:December 17, 2026",
@@ -140,7 +141,6 @@
     "devin:v3.17.19:December 14, 2026",
     "devin:v3.17.16:December 9, 2026",
     "devin:v3.16.16:December 3, 2026",
-    "devin:v3.16.11:December 2, 2026",
-    "devin:v3.15.14:November 25, 2026"
+    "devin:v3.16.11:December 2, 2026"
   ]
 }
