@@ -108,11 +108,11 @@
     "learn-chatgpt:codex-2026-12-04-app"
   ],
   "openclaw": [
+    "github:openclaw/openclaw:497298198",
     "github:openclaw/openclaw:496066762",
     "github:openclaw/openclaw:495344808",
     "github:openclaw/openclaw:493135969",
-    "github:openclaw/openclaw:491004898",
-    "github:openclaw/openclaw:491142438"
+    "github:openclaw/openclaw:491004898"
   ],
   "cline": [
     "github:cline/cline:485449547",
